@@ -4,6 +4,7 @@ Titine's Quest is a drinking board game with RPG elements, plot twists and mini-
 This repository gathers all the scripts for simulating games with various classes.
 
 ## Table of contents
-- Rules
+- [Rules](https://github.com/SwagPolice/titine-quest-the-game/wiki/Rules)
 - Classes
 - Lore
+- Next steps
