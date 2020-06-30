@@ -5,6 +5,6 @@ This repository gathers all the scripts for simulating games with various classe
 
 ## Table of contents
 - [Rules](https://github.com/SwagPolice/titine-quest-the-game/wiki/Rules)
-- C[Classes](https://github.com/SwagPolice/titine-quest-the-game/wiki/Classes)
+- [Classes](https://github.com/SwagPolice/titine-quest-the-game/wiki/Classes)
 - Lore
 - Next steps
