@@ -8,5 +8,5 @@ It all started with a joke: a board game drawn on a pizza box for New Year's Eve
 ## Table of contents
 - [Rules](https://github.com/SwagPolice/titine-quest-the-game/wiki/Rules)
 - [Classes](https://github.com/SwagPolice/titine-quest-the-game/wiki/Classes)
-- Lore
+- [Lore](https://github.com/SwagPolice/titine-quest-the-game/wiki/Lore)
 - [Next steps](https://github.com/SwagPolice/titine-quest-the-game/wiki/Next-steps)
